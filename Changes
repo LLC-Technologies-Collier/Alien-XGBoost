@@ -1,5 +1,10 @@
 Revision history for Alien-XGBoost
 
+0.051  2026-12-19
+        - Bump version to 0.051 to supersede existing CPAN 0.05 release under co-maint.
+        - Set runtime_prop->{ffi_name} = 'xgboost' in sys gather for FFI::Platypus / AI::XGBoost compatibility.
+        - Remove stale onnxruntime include probe paths from alienfile.
+
 0.013  2026-12-11
         - Trim filler wording in documentation.
 
